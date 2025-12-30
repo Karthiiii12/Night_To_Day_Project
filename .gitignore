@@ -1,0 +1,14 @@
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore heavy data folders
+data/raw/
+data/processed/
+
+# We will ALLOW data/results so you can show the output on GitHub
+# But usually, we ignore all data. For now, keep results.
+
+# Ignore virtual environment (if you have one)
+env/
+venv/
